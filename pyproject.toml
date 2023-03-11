@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "lightfm"
+version = "1.16"
+description = "LightFM recommendation model"
+authors = ["Lyst Ltd (Maciej Kula)"]
+license = "MIT"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+numpy = "*"
+scipy = "^1.0.0"
+requests = "*"
+scikit-learn = "*"
+
+[tool.poetry.build]
+script = "build.py"
+generate-setup-file = true
+
+[tool.poetry.group.test]
+
+[tool.poetry.group.test.dependencies]
+pytest = "^6.0.0"
+requests = "*"
+
+[build-system]
+requires = ["poetry-core", "setuptools"]
+build-backend = "poetry.core.masonry.api"
